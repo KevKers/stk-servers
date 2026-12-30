@@ -1,11 +1,11 @@
 # stk-servers
 
-An archived live wev service used to monitor live online players in supertuxkart game servers using official game API
+An archived live web service used to monitor live online players in supertuxkart game servers using official game API
 ## Official Notice
 > **⚠️ Service Notice:** This service has officially ended (`HTTP 404`) following the recent upstream PHP flaw affecting the official SuperTuxKart API endpoints. The repository remains archived here as a showcase of the UI and frontend architecture.
 
 
-**[View it live*](https://kevkers.github.io/stk-servers/)
+* [View it live](https://kevkers.github.io/stk-servers/)
 
 ## Features
 - **Live player tracking:** Displays total online players and active AI bots in real time
